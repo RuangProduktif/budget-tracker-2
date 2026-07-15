@@ -1,0 +1,10 @@
+{
+  "name": "Budget Tracker",
+  "description": "Catat pemasukan & pengeluaran dengan mudah",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
